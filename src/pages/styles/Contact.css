@@ -1,0 +1,129 @@
+:root {
+  --blue-900: #0b3b66;
+  --blue-600: #1670f0;
+  --orange: #ff7a18;
+  --muted: #6b7280;
+  --bg: #ffffff;
+  --card-bg: #f8fafc;
+}
+
+.contact-page {
+  font-family: Inter, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--blue-900);
+  padding-bottom: 40px;
+}
+
+/* Header */
+.contact-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(90deg, rgba(22,112,240,0.08), rgba(255,122,24,0.04));
+}
+
+.contact-header h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-header p {
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Form */
+.contact-form {
+  flex: 1 1 60%;
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(11,59,102,0.06);
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.send-btn {
+  background: var(--blue-600);
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background: var(--blue-900);
+}
+
+/* Contact Info */
+.contact-info {
+  flex: 1 1 35%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(11,59,102,0.06);
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin-bottom: 8px;
+  color: var(--muted);
+}
+
+.contact-info a {
+  color: var(--blue-600);
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+}
+.search-box button {
+  background: transparent;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}

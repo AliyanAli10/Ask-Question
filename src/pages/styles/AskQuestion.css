@@ -1,0 +1,269 @@
+.navbar-log{
+  width: 770px;
+
+}
+.info-section {
+  background: #f8f9fa;
+  padding: 15px 20px;
+  border: 1px solid #d6d9dc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.info-section p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.info-section p a {
+  color: #0074cc;
+  text-decoration: none;
+}
+
+.info-section p a:hover {
+  text-decoration: underline;
+}
+
+.steps {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  text-align: center;
+}
+.steps span {
+  flex: 1;
+}
+
+.ask-container {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #2d2d2d;
+}
+
+.ask-form h3 {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #242729;
+}
+
+.ask-form p {
+  font-size: 13px;
+  margin: 5px 0 10px 0;
+  color: #555;
+}
+
+.title-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.editor {
+  margin-bottom: 20px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.ql-toolbar {
+  border-radius: 6px 6px 0 0;
+}
+
+.ql-container {
+  border-radius: 0 0 6px 6px;
+  min-height: 150px;
+}
+
+.ql-editor {
+  padding: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+.post-btn {
+  background: #0a95ff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.post-btn:hover {
+  background: #0074cc;
+}
+
+
+.posts {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-card {
+  border: 1px solid #d6d9dc;
+  border-radius: 6px;
+  padding: 16px;
+  background: #fff;
+}
+
+.post-card h3 {
+  margin: 0 0 10px 0;
+  color: #0a0a0a;
+}
+
+.post-details {
+  margin-bottom: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #2d2d2d;
+}
+
+
+.post-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.post-actions button {
+  background: #f8f9f9;
+  border: 1px solid #d6d9dc;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.post-actions button:hover {
+  background: #e3e6e8;
+}
+
+
+.comments h4 {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.comments ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.comments li {
+  background: #f3f3f3;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.comment-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.comment-form input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #c4c4c4;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.comment-form button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.comment-form button:hover {
+  background: #1e7e34;
+}
+
+
+
+
+
+
+/*title*/
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-actions {
+  margin-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* post post ho gya us ka css code hh */
+.success-message {
+  position: fixed;
+  top: 60px; 
+  left: 0;
+  width: 100%;
+  background: #4caf50;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-weight: 500;
+  z-index: 1000;
+  border-bottom: 2px solid #388e3c;
+
+  animation: slideDown 0.4s ease, fadeOut 0.5s ease 2.5s forwards;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
